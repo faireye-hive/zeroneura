@@ -1,0 +1,158 @@
+{
+  "synonyms": {
+    "computador": [
+      "pc",
+      "microcomputador"
+    ],
+    "lentidao": [
+      "lento",
+      "lenta",
+      "devagar",
+      "travando",
+      "travamento",
+      "trava"
+    ],
+    "celular": [
+      "smartphone",
+      "telefone movel"
+    ],
+    "regar": [
+      "regando",
+      "regue",
+      "irrigar",
+      "molhar"
+    ],
+    "cacto": [
+      "cactos"
+    ],
+    "planta": [
+      "plantas",
+      "vegetal"
+    ],
+    "saudacao": [
+      "oi",
+      "ola",
+      "opa",
+      "bom dia",
+      "boa tarde",
+      "boa noite",
+      "e ai"
+    ],
+    "obrigado": [
+      "obrigada",
+      "valeu",
+      "agradeco"
+    ],
+    "triste": [
+      "tristeza",
+      "desanimado",
+      "desanimada"
+    ],
+    "rapidez": [
+      "rapido",
+      "rapida",
+      "veloz",
+      "mais rapido"
+    ],
+    "aprender": [
+      "estudar",
+      "aprendizado"
+    ],
+    "desempenho": [
+      "performance"
+    ]
+  },
+  "parents": {
+    "notebook": "computador",
+    "desktop": "computador",
+    "cacto": "planta",
+    "pimenteira": "planta"
+  },
+  "intents": {
+    "saudacao": [
+      "^(?:oi|ola|opa|bom dia|boa tarde|boa noite|e ai)[!?. ]*$"
+    ],
+    "agradecimento": [
+      "^(?:obrigad[oa]|valeu|agradeco)[!?. ]*$"
+    ],
+    "definicao": [
+      "\\b(?:o que e|o que significa|qual o significado)\\b"
+    ],
+    "permissao": [
+      "\\b(?:posso|pode|devo|deveria)\\b"
+    ],
+    "preferencia": [
+      "\\b(?:gosto|prefiro|adoro|odeio)\\b"
+    ],
+    "instrucao": [
+      "\\bcomo\\b",
+      "\\b(?:me ensine|me ajude|o que fazer|quero aprender)\\b"
+    ]
+  },
+  "stopwords": [
+    "a",
+    "o",
+    "as",
+    "os",
+    "um",
+    "uma",
+    "uns",
+    "umas",
+    "de",
+    "da",
+    "do",
+    "das",
+    "dos",
+    "e",
+    "em",
+    "no",
+    "na",
+    "nos",
+    "nas",
+    "para",
+    "por",
+    "com",
+    "eu",
+    "me",
+    "meu",
+    "minha",
+    "seu",
+    "sua",
+    "voce",
+    "voces",
+    "ele",
+    "ela",
+    "eles",
+    "elas",
+    "isso",
+    "isto",
+    "aquilo",
+    "que",
+    "qual",
+    "quais",
+    "como",
+    "faco",
+    "fazer",
+    "queria",
+    "quero",
+    "saber",
+    "muito",
+    "demais",
+    "um pouco",
+    "cara",
+    "esta",
+    "estou",
+    "ser",
+    "e",
+    "hoje",
+    "favor",
+    "meu",
+    "ter",
+    "tem",
+    "tenho",
+    "mais",
+    "posso",
+    "pode",
+    "devo"
+  ]
+}
